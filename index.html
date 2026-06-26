@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Currency</title>
+    <style>
+        body {
+            font-family:'Courier New', Courier, monospace;
+            background: linear-gradient(to left, #fdc201, #c07300) no-repeat;
+            padding: 0px;
+            margin: 0px;
+            height: 100vh;
+        }
+        .container {
+            max-width: 90%;
+            margin: 0 auto;
+            text-align: justify;
+        }
+        ul {
+            list-style-type: none;
+            display: flex;
+            flex-direction: row;
+            gap: 10%;
+            justify-content: center;
+        }
+        ul a {
+            text-decoration: none;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        ul a:hover {
+            background-color: rgb(255, 177, 22);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10%;
+        }
+        .card {
+            text-align: center;
+            background-color:saddlebrown;
+            border-radius: 20px;
+            padding: 10px;
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @media (max-width: 800px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            ul {
+                flex-direction: column;
+            }
+            ul li {
+                margin-bottom: 25px;
+            }
+            body {
+                height: 180vh;
+            }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <h1>What is a Crypto Currency?</h1>
+            <p>It's a digital non centralized asset or currency that can be traded like normal currencies but in a digital manner it toughly depends on the science of cryptography and randomness to ensure the validity and safety of transactions in addition to miners who verify and audit transactions and take rewards based on this.</p>
+            <h2>Popular Crypto Currency Exchanges</h2>
+            <ul>
+                <li><a href="https://www.binance.com/">Binance</a></li>
+                <li><a href="https://www.coinbase.com/">Coinbase</a></li>
+                <li><a href="https://www.kraken.com/">Kraken</a></li>
+                <li><a href="https://www.bybit.com/">Bybit</a></li>
+            </ul>
+            <h2>Crypto Currency Examples</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6557/6557081.png" alt="Bitcoin">
+                    <h3>Bitcoin</h3>
+                </div>
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6001/6001368.png" alt="Ethereum">
+                    <h3>Ethereum</h3>
+                </div>
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/825/825509.png" alt="Ripple">
+                    <h3>Ripple</h3>
+                </div>
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6557/6557083.png" alt="Cardano">
+                    <h3>Cardano</h3>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
